@@ -1,0 +1,6 @@
+{
+  "name": "Xiva Qal'asi — Xonlik Strategiyasi",
+  "description": "Xiva xonligi davridagi 20:9 mobil strategiya o'yini: qal'a qurish, resurs yig'ish, qo'shin tuzish va dushman to'lqinlaridan himoyalanish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
